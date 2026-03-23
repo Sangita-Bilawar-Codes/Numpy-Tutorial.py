@@ -1,0 +1,5 @@
+# We can check the datatype of an array by dtype.
+import numpy as np
+arr = np.arr([1,2,3,4,5])
+print(arr)
+print(arr.dtype)
